@@ -1,17 +1,17 @@
 {
-  "name": "taskive-web-app",
+  "name": "with-tailwind",
   "private": true,
   "scripts": {
     "build": "turbo run build",
     "dev": "turbo run dev",
     "lint": "turbo run lint",
-    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
-    "check-types": "turbo run check-types"
+    "check-types": "turbo run check-types",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\""
   },
   "devDependencies": {
-    "prettier": "^3.6.2",
-    "turbo": "^2.5.6",
-    "typescript": "5.9.2"
+    "prettier": "^3.6.0",
+    "prettier-plugin-tailwindcss": "^0.6.11",
+    "turbo": "^2.5.6"
   },
   "engines": {
     "node": ">=18"
@@ -20,5 +20,18 @@
   "workspaces": [
     "apps/*",
     "packages/*"
-  ]
+  ],
+  "dependencies": {
+    "@hookform/resolvers": "^5.2.1",
+    "@tanstack/react-query": "^5.87.4",
+    "axios": "^1.11.0",
+    "firebase": "^12.2.1",
+    "framer-motion": "^12.23.12",
+    "react-hook-form": "^7.62.0",
+    "react-icons": "^5.5.0",
+    "react-otp-input": "^3.1.1",
+    "react-toastify": "^11.0.5",
+    "tailwind": "^4.0.0",
+    "zod": "^4.1.5"
+  }
 }
