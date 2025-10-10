@@ -3,6 +3,6 @@
   "compilerOptions": {
     "outDir": "dist"
   },
-  "include": ["src"],
+  "include": ["src", "components/sidebar.tsx", "components/ui/spinner.tsx"],
   "exclude": ["dist", "build", "node_modules"]
 }
